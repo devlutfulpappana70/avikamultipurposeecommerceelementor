@@ -1,0 +1,1176 @@
+{
+    "version": "0.4",
+    "title": "Global Kit Styles",
+    "type": "section",
+    "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": [
+            "These are the global theme styles configured through the Elementor Theme Styles area."
+        ],
+        "wp_page_template": "default"
+    },
+    "content": [],
+    "page_settings": {
+        "system_colors": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "color": "#0B0F2B"
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "color": "#0D0D0D"
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "color": "#7D8184"
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "color": "#404040"
+            }
+        ],
+        "custom_colors": [
+            {
+                "_id": "db9f6f9",
+                "title": "bg-button",
+                "color": "#1009D4"
+            },
+            {
+                "_id": "680a2e1",
+                "title": "bg-footer",
+                "color": "#0B0F2B"
+            },
+            {
+                "_id": "8c6e4a7",
+                "title": "color-white",
+                "color": "#FFFFFF"
+            },
+            {
+                "_id": "44c1de4",
+                "title": "bg-input",
+                "color": "#0000004D"
+            },
+            {
+                "_id": "235efb4",
+                "title": "New Item #5",
+                "color": "#0C0B0B"
+            },
+            {
+                "_id": "f0b3af8",
+                "title": "bg-section-home-02",
+                "color": "#111111"
+            },
+            {
+                "_id": "92e4110",
+                "title": "New Item #7",
+                "color": "#0167DA"
+            },
+            {
+                "_id": "6d819c4",
+                "title": "line",
+                "color": "#FFFFFF1A"
+            },
+            {
+                "_id": "bf66953",
+                "title": "color-red",
+                "color": "#FA593F"
+            },
+            {
+                "_id": "23dcf9e",
+                "title": "New Item #10",
+                "color": "#A8A6A6"
+            },
+            {
+                "_id": "0e8a636",
+                "title": "New Item #11",
+                "color": "#FCF6EB"
+            }
+        ],
+        "system_typography": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.75,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 3.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 2.357,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 17,
+                    "sizes": []
+                },
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.765,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_weight": "500",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                },
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.667,
+                    "sizes": []
+                }
+            }
+        ],
+        "custom_typography": [
+            {
+                "_id": "69e278a",
+                "title": "font-oswald-15",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "3e9a06a",
+                "title": "font-oswald-48",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.208,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "440db90",
+                "title": "font-dmsan-22",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.318,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "a0b5376",
+                "title": "font-oswald-36",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 36,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.278,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "b7f9499",
+                "title": "font-oswald-24-normal",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.125,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "4cd16dd",
+                "title": "font-oswald-13",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 13,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 2.9,
+                    "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+            },
+            {
+                "_id": "6c1625a",
+                "title": "font-oswald-14",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.667,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 3,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "69466ad",
+                "title": "font-dmsan-24",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.25,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "d1cf705",
+                "title": "font-dmsan-30",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "82e85bb",
+                "title": "font-dmsan-18",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.667,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "3629319",
+                "title": "font-dmsan-30-400",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.333,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "b39cb9a",
+                "title": "font-dmsan-18-400",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.333,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "360f158",
+                "title": "font-dmsan-14-400",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.714,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "aa9af77",
+                "title": "font-dmsan-14-bold",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 2.571,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 1.5,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "3f89515",
+                "title": "font-oswald-48-normal",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.25,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 35,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "16f612b",
+                "title": "font-oswald-15-400",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.667,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "10abcc1",
+                "title": "font-oswald-36",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 36,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.278,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "1b8e89e",
+                "title": "font-dmssan-17",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 17,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.588,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "12424ce",
+                "title": "font-oswald-20",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "c35a6b5",
+                "title": "font-oswald-18",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.667,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "1d4fe50",
+                "title": "font-oswald-18-400",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 1.8,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "0fa8d03",
+                "title": "font-oswald-49",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 49,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.25,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 0.5,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "7a85f85",
+                "title": "font-dmsan-16",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.75,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "a4cabc8",
+                "title": "font-oswald-30",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "9dd67e4",
+                "title": "font-dmsan-16-400",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "1468835",
+                "title": "font-oswald-25",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "8e8d55a",
+                "title": "font-oswald-35",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 35,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "e95f1d5",
+                "title": "font-dmsan-20",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.333,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "8e7b79d",
+                "title": "font-oswald-46",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 46,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "42ab4a5",
+                "title": "font-dmsan-15",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.75,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "eec6ba5",
+                "title": "font-dmsan-16-uppercase",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.75,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 3.6,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "e1548b8",
+                "title": "font-oswal-72",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 72,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 45,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 35,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.25,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "f4ea829",
+                "title": "font-dmsan-14-500",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.75,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "d0b00f7",
+                "title": "font-dmsan-15-600",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "05c5172",
+                "title": "font-dmsan-13-600",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 13,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "507f9a9",
+                "title": "font-oswal-60",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.5,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "49965c8",
+                "title": "font-oswald-13-01",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 13,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "px",
+                    "size": 1.6,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "e49a3eb",
+                "title": "font-oswal-16",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 2.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "b4fd756",
+                "title": "font-oswal-36-uppercase",
+                "typography_typography": "custom",
+                "typography_font_family": "Oswald",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 36,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "589aef7",
+                "title": "font-dmsan-24",
+                "typography_typography": "custom",
+                "typography_font_family": "DM Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.25,
+                    "sizes": []
+                }
+            }
+        ],
+        "default_generic_fonts": "Sans-serif",
+        "h1_color": "#0D0D0D",
+        "h1_typography_typography": "custom",
+        "h1_typography_font_family": "Oswald",
+        "h1_typography_font_size": {
+            "unit": "px",
+            "size": 48,
+            "sizes": []
+        },
+        "h1_typography_font_weight": "400",
+        "h1_typography_text_transform": "capitalize",
+        "h1_typography_line_height": {
+            "unit": "em",
+            "size": 1.333,
+            "sizes": []
+        },
+        "h2_color": "#0D0D0D",
+        "h2_typography_typography": "custom",
+        "h2_typography_font_family": "Oswald",
+        "h2_typography_font_size": {
+            "unit": "px",
+            "size": 38,
+            "sizes": []
+        },
+        "h2_typography_font_weight": "400",
+        "h2_typography_text_transform": "uppercase",
+        "h2_typography_line_height": {
+            "unit": "em",
+            "size": 1.278,
+            "sizes": []
+        },
+        "h3_color": "#0D0D0D",
+        "h3_typography_typography": "custom",
+        "h3_typography_font_family": "Oswald",
+        "h3_typography_font_size": {
+            "unit": "px",
+            "size": 30,
+            "sizes": []
+        },
+        "h3_typography_font_weight": "400",
+        "h3_typography_text_transform": "uppercase",
+        "h3_typography_line_height": {
+            "unit": "em",
+            "size": 1.2,
+            "sizes": []
+        },
+        "h4_color": "#0D0D0D",
+        "h4_typography_typography": "custom",
+        "h4_typography_font_family": "Oswald",
+        "h4_typography_font_size": {
+            "unit": "px",
+            "size": 24,
+            "sizes": []
+        },
+        "h4_typography_font_weight": "400",
+        "h4_typography_text_transform": "uppercase",
+        "h4_typography_line_height": {
+            "unit": "em",
+            "size": 1.125,
+            "sizes": []
+        },
+        "h5_color": "#0D0D0D",
+        "h5_typography_typography": "custom",
+        "h5_typography_font_family": "Oswald",
+        "h5_typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+        },
+        "h5_typography_font_weight": "400",
+        "h5_typography_text_transform": "uppercase",
+        "h5_typography_line_height": {
+            "unit": "em",
+            "size": 1.278,
+            "sizes": []
+        },
+        "h6_color": "#0D0D0D",
+        "h6_typography_typography": "custom",
+        "h6_typography_font_family": "Oswald",
+        "h6_typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+        },
+        "h6_typography_font_weight": "400",
+        "h6_typography_text_transform": "uppercase",
+        "h6_typography_line_height": {
+            "unit": "em",
+            "size": 1.125,
+            "sizes": []
+        },
+        "button_typography_typography": "custom",
+        "button_typography_font_family": "Oswald",
+        "button_typography_font_size": {
+            "unit": "px",
+            "size": 13,
+            "sizes": []
+        },
+        "button_typography_font_weight": "600",
+        "page_title_selector": "h1.entry-title",
+        "activeItemIndex": 1,
+        "__globals__": {
+            "h2_color": "globals\/colors?id=secondary",
+            "h3_color": "globals\/colors?id=secondary",
+            "h1_color": "globals\/colors?id=secondary",
+            "h1_typography_typography": "",
+            "h2_typography_typography": "",
+            "h3_typography_typography": "",
+            "h4_color": "globals\/colors?id=secondary",
+            "h4_typography_typography": "",
+            "h5_color": "globals\/colors?id=secondary",
+            "h5_typography_typography": "",
+            "h6_color": "globals\/colors?id=secondary",
+            "h6_typography_typography": "",
+            "button_text_color": "globals\/colors?id=8c6e4a7",
+            "button_background_color": "globals\/colors?id=secondary",
+            "button_hover_background_color": "globals\/colors?id=bf66953",
+            "body_color": "globals\/colors?id=text",
+            "body_typography_typography": "",
+            "form_label_color": "globals\/colors?id=secondary",
+            "form_field_text_color": "globals\/colors?id=secondary",
+            "form_field_focus_text_color": "globals\/colors?id=secondary",
+            "link_normal_color": "globals\/colors?id=secondary",
+            "link_hover_color": "globals\/colors?id=bf66953",
+            "button_hover_text_color": "globals\/colors?id=8c6e4a7"
+        },
+        "viewport_md": 768,
+        "viewport_lg": 1025,
+        "button_typography_text_transform": "uppercase",
+        "button_box_shadow_box_shadow": {
+            "horizontal": 0,
+            "vertical": 5,
+            "blur": 4.75,
+            "spread": 0.25,
+            "color": "rgba(37, 80.00000000000009, 98.00000000000001, 0.05)"
+        },
+        "button_border_radius": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+        },
+        "button_padding": {
+            "unit": "px",
+            "top": "16",
+            "right": "45",
+            "bottom": "17",
+            "left": "47",
+            "isLinked": false
+        },
+        "button_typography_letter_spacing": {
+            "unit": "px",
+            "size": 2.9,
+            "sizes": []
+        },
+        "h2_typography_font_size_mobile": {
+            "unit": "px",
+            "size": 30,
+            "sizes": []
+        },
+        "body_color": "#7D8184",
+        "body_typography_typography": "custom",
+        "body_typography_font_family": "DM Sans",
+        "body_typography_font_size": {
+            "unit": "px",
+            "size": 17,
+            "sizes": []
+        },
+        "body_typography_font_weight": "400",
+        "body_typography_text_transform": "none",
+        "body_typography_line_height": {
+            "unit": "em",
+            "size": 1.765,
+            "sizes": []
+        },
+        "button_text_color": "#FFFFFF",
+        "button_hover_background_color": "#0B0F2B",
+        "form_field_focus_border_border": "solid",
+        "form_field_focus_border_width": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+        },
+        "form_field_focus_border_radius": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+        },
+        "form_field_padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "0",
+            "bottom": "10",
+            "left": "20",
+            "isLinked": false
+        }
+    }
+}
